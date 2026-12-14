@@ -3,9 +3,6 @@ Multimedia codecs
 
 Some multimedia content requires additional codecs to be installed.
 
-.. note::
-    If you were online when installing Linux Mint and you ticked the option to install these codecs, they are already installed.
-
 1. Launch :menuselection:`Menu --> Sound & Video --> Install Multimedia Codecs`.
 
 .. figure:: images/mint-meta-codecs.png
