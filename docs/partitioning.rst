@@ -6,7 +6,7 @@ Disks and partitions under Linux
 
 If you are not familiar with the Linux naming scheme for devices and partitions, or the concept of filesystems and mount points, read:
 
-* `What you need to know about disks and disk partitions in Linux <https://linuxbsdos.com/2021/11/27/what-you-need-to-know-about-disks-and-disk-partitions-in-linux/>`_
+* `Partitioning (Arch Wiki) <https://wiki.archlinux.org/title/Partitioning>`_
 * `Device Names in Linux <https://www.debian.org/releases/bookworm/amd64/apcs04.en.html>`_
 * `File system hierarchy overview <https://www.freedesktop.org/software/systemd/man/latest/file-hierarchy.html>`_
 
